@@ -1,0 +1,110 @@
+.fav-workers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.fav-worker-card { display: flex; flex-direction: column; gap: 10px; }
+
+.fwc-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  position: relative;
+}
+
+.fwc-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #fef08a, #fbcfe8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.fwc-info h3 { font-size: 15px; font-weight: 700; color: var(--text); }
+.fwc-info p  { font-size: 12px; color: var(--text-light); margin-top: 2px; }
+
+.fwc-remove-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 50%;
+  font-size: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+.fwc-remove-btn:hover { background: #fca5a5; }
+
+.fwc-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+.avail-dot.green  { color: #16a34a; font-weight: 600; }
+.avail-dot.yellow { color: #ca8a04; font-weight: 600; }
+.avail-dot.red    { color: #dc2626; font-weight: 600; }
+
+.fwc-portfolio {
+  display: flex;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.fwc-portfolio-img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid #fef08a;
+}
+
+.fwc-portfolio-more {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-sm);
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-light);
+  border: 1.5px solid #e5e7eb;
+}
+
+.fwc-note-section { margin-top: 4px; }
+
+.fwc-note-display {
+  cursor: pointer;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: 1.5px dashed #e5e7eb;
+  transition: border-color 0.2s;
+}
+.fwc-note-display:hover { border-color: #a78bfa; }
+
+.fwc-note-text        { font-size: 13px; color: var(--text); }
+.fwc-note-placeholder { font-size: 13px; color: var(--text-light); }
+
+.fwc-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+.fwc-actions .btn { flex: 1; }

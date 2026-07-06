@@ -1,0 +1,17 @@
+◇ injected env (5) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+🚀 SmartHire server running on http://localhost:5000
+📦 Environment: development
+✅ MongoDB Connected: 127.0.0.1
+👷 CREATE WORKER PROFILE by testw_1777900709961@test.com
+(node:18004) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
+🏢 CREATE EMPLOYER PROFILE by teste_1777900709961@test.com
+💼 CREATE JOB attempt by teste_1777900709961@test.com data: {
+  jobTitle: 'Test Plumber',
+  location: 'Mumbai',
+  wage: 600,
+  workDate: '2026-05-05T13:18:32.541Z',
+  workersNeeded: 2
+}
+📄 APPLY JOB attempt by testw_1777900709961@test.com jobId: 69f89ca84f70fb1f9aa89914
+📄 APPLY JOB attempt by ravi@worker.com jobId: 69d530fc1bb4f55c1554d84d

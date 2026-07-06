@@ -1,0 +1,58 @@
+◇ injected env (5) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+🚀 SmartHire server running on http://localhost:5000
+📦 Environment: development
+✅ MongoDB Connected: 127.0.0.1
+(node:26640) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
+📄 APPLY JOB attempt by mike@worker.com jobId: 69d4a11a1210ac5335038965
+💼 CREATE JOB attempt by meena@employer.com data: {
+  jobTitle: 'Carpenter needed',
+  location: 'chennai',
+  wage: 750,
+  workDate: '2026-04-08',
+  workersNeeded: 1
+}
+🚨 SERVER ERROR: CastError: Cast to ObjectId failed for value "[object Object]" (type string) at path "userId" for model "WorkerProfile"
+    at SchemaObjectId.cast (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\schema\objectId.js:252:11)
+    at SchemaType.applySetters (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\schemaType.js:1320:12)
+    at SchemaType.castForQuery (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\schemaType.js:1746:17)
+    at cast (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\cast.js:386:32)
+    at Query.cast (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:5127:12)
+    at Query._castConditions (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:2376:10)
+    at model.Query._findOne (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:2716:8)
+    at model.Query.exec (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:4726:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getWorkerProfile (d:\Fullstack_proj\smart_job_portal\server\controllers\workerController.js:41:21)
+🚨 SERVER ERROR: CastError: Cast to ObjectId failed for value "[object Object]" (type string) at path "userId" for model "WorkerProfile"
+    at SchemaObjectId.cast (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\schema\objectId.js:252:11)
+    at SchemaType.applySetters (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\schemaType.js:1320:12)
+    at SchemaType.castForQuery (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\schemaType.js:1746:17)
+    at cast (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\cast.js:386:32)
+    at Query.cast (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:5127:12)
+    at Query._castConditions (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:2376:10)
+    at model.Query._findOne (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:2716:8)
+    at model.Query.exec (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:4726:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getWorkerProfile (d:\Fullstack_proj\smart_job_portal\server\controllers\workerController.js:41:21)
+🚨 SERVER ERROR: CastError: Cast to ObjectId failed for value "[object Object]" (type string) at path "userId" for model "WorkerProfile"
+    at SchemaObjectId.cast (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\schema\objectId.js:252:11)
+    at SchemaType.applySetters (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\schemaType.js:1320:12)
+    at SchemaType.castForQuery (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\schemaType.js:1746:17)
+    at cast (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\cast.js:386:32)
+    at Query.cast (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:5127:12)
+    at Query._castConditions (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:2376:10)
+    at model.Query._findOne (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:2716:8)
+    at model.Query.exec (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:4726:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getWorkerProfile (d:\Fullstack_proj\smart_job_portal\server\controllers\workerController.js:41:21)
+🚨 SERVER ERROR: CastError: Cast to ObjectId failed for value "[object Object]" (type string) at path "userId" for model "WorkerProfile"
+    at SchemaObjectId.cast (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\schema\objectId.js:252:11)
+    at SchemaType.applySetters (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\schemaType.js:1320:12)
+    at SchemaType.castForQuery (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\schemaType.js:1746:17)
+    at cast (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\cast.js:386:32)
+    at Query.cast (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:5127:12)
+    at Query._castConditions (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:2376:10)
+    at model.Query._findOne (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:2716:8)
+    at model.Query.exec (d:\Fullstack_proj\smart_job_portal\server\node_modules\mongoose\lib\query.js:4726:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getWorkerProfile (d:\Fullstack_proj\smart_job_portal\server\controllers\workerController.js:41:21)

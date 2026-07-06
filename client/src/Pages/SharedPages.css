@@ -1,0 +1,458 @@
+/* Filter Tabs */
+.filter-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.filter-tab {
+  padding: 8px 18px;
+  border: 2px solid #fef08a;
+  border-radius: var(--radius-full);
+  background: #fffdf7;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-light);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-tab:hover { border-color: #bfdbfe; background: #dbeafe; color: #1e40af; }
+.filter-tab.active { background: #fef08a; color: #92400e; border-color: #fde047; }
+
+/* Application Tracking Cards */
+.app-cards-list { display: flex; flex-direction: column; gap: 14px; }
+
+.app-track-card { overflow: hidden; }
+
+/* atc-body replaces the old direct padding on app-track-card */
+.atc-body {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 20px 24px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.atc-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  flex: 1;
+  min-width: 0;
+}
+
+.atc-job-icon {
+  width: 44px;
+  height: 44px;
+  background: #fff9c4;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+  border: 1px solid #fef08a;
+}
+
+.atc-info h3 { font-size: 16px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+.atc-employer { font-size: 13px; color: var(--text-light); margin-bottom: 4px; }
+.atc-meta { font-size: 13px; color: var(--text-light); }
+.atc-note { font-size: 13px; color: var(--text-light); font-style: italic; margin-top: 4px; }
+.atc-status-msg { font-size: 12px; }
+
+.atc-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.atc-date { font-size: 12px; color: var(--text-light); }
+.atc-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+
+/* Saved Jobs Grid */
+.saved-jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.saved-job-card { padding: 20px; }
+
+.sjc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.sjc-header h3 { font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+.sjc-employer { font-size: 13px; color: var(--text-light); }
+
+.unsave-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  transition: transform 0.2s;
+  flex-shrink: 0;
+}
+
+.unsave-btn:hover { transform: scale(1.2); }
+
+.sjc-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--text-light);
+  margin-bottom: 10px;
+}
+
+.sjc-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.workers-needed { font-size: 13px; color: var(--text-light); }
+
+.btn-applied {
+  background: #e2e8f0;
+  color: var(--text-light);
+  border: none;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: not-allowed;
+}
+
+/* History Cards */
+.history-list { display: flex; flex-direction: column; gap: 14px; }
+.history-card { overflow: hidden; }
+
+.hc-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 24px;
+  flex-wrap: wrap;
+}
+
+.hc-icon {
+  width: 44px;
+  height: 44px;
+  background: #dbeafe;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+  border: 1px solid #bfdbfe;
+}
+
+.hc-info { flex: 1; min-width: 0; }
+.hc-info h3 { font-size: 16px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+.hc-employer { font-size: 13px; color: var(--text-light); margin-bottom: 6px; }
+
+.hc-meta-row { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; color: var(--text-light); }
+
+.hc-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.hc-date { font-size: 12px; color: var(--text-light); }
+
+/* Modal shared */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9000;
+  padding: 20px;
+}
+
+.modal-box {
+  background: white;
+  border-radius: var(--radius);
+  width: 100%;
+  max-width: 480px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  border: 1.5px solid #fef08a;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border);
+  background: #fffdf7;
+}
+
+.modal-header h3 { font-size: 18px; font-weight: 700; }
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: var(--text-light);
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.modal-close:hover { background: #fff9c4; }
+.modal-body { padding: 24px; }
+
+.modal-footer {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding: 16px 24px;
+  border-top: 1px solid var(--border);
+  background: #fffdf7;
+}
+
+/* Star Selector */
+.star-selector { display: flex; gap: 6px; }
+
+.star-btn {
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #fef08a;
+  transition: color 0.15s, transform 0.15s;
+  padding: 0;
+}
+
+.star-btn:hover, .star-btn.active { color: #f59e0b; transform: scale(1.1); }
+
+/* Chat */
+.chat-modal { max-width: 500px; }
+
+.chat-messages {
+  height: 300px;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #fffdf7;
+}
+
+.chat-empty { text-align: center; color: var(--text-light); font-size: 14px; margin: auto; }
+
+.chat-msg {
+  max-width: 75%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  word-break: break-word;
+}
+
+.chat-msg.mine {
+  align-self: flex-end;
+  background: #fef08a;
+  color: #92400e;
+  border-bottom-right-radius: 4px;
+}
+
+.chat-msg.theirs {
+  align-self: flex-start;
+  background: white;
+  color: var(--text);
+  border: 1px solid #fef08a;
+  border-bottom-left-radius: 4px;
+}
+
+.chat-text { font-size: 14px; line-height: 1.4; }
+.chat-time { font-size: 11px; opacity: 0.7; margin-top: 4px; }
+
+.chat-input-row {
+  display: flex;
+  gap: 10px;
+  padding: 14px 16px;
+  border-top: 1px solid var(--border);
+}
+
+/* Wage badge */
+.wage-badge-large {
+  display: inline-block;
+  background: #fff9c4;
+  color: #92400e;
+  border: 1.5px solid #fef08a;
+  padding: 6px 16px;
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Worker Inline Details (employer Applications page) */
+.worker-inline-details {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.wid-avail {
+  display: inline-block;
+  color: white;
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.wid-meta { font-size: 12px; color: var(--text-light); }
+.wid-bio  { font-size: 12px; color: var(--text-light); font-style: italic; margin-top: 2px; }
+
+/* Worker-side chat modal (MyApplications) */
+.ma-chat-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9000;
+  padding: 20px;
+}
+
+.ma-chat-box {
+  background: white;
+  border-radius: var(--radius);
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-lg);
+  border: 1.5px solid #fef08a;
+  overflow: hidden;
+}
+
+.ma-chat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #fef08a;
+  background: #fffdf7;
+  flex-shrink: 0;
+}
+
+.ma-chat-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #fef08a, #bfdbfe);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.ma-chat-header-info { flex: 1; }
+.ma-chat-header-info h3 { font-size: 15px; font-weight: 700; color: var(--text); }
+.ma-chat-header-info p  { font-size: 12px; color: var(--text-light); margin-top: 2px; }
+
+.ma-chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #fffdf7;
+  min-height: 280px;
+  max-height: 380px;
+}
+
+.ma-chat-empty {
+  text-align: center;
+  color: var(--text-light);
+  font-size: 14px;
+  margin: auto;
+}
+
+.ma-chat-msg {
+  max-width: 75%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  word-break: break-word;
+}
+
+.ma-chat-msg.mine {
+  align-self: flex-end;
+  background: #fef08a;
+  color: #92400e;
+  border-bottom-right-radius: 4px;
+}
+
+.ma-chat-msg.theirs {
+  align-self: flex-start;
+  background: white;
+  color: var(--text);
+  border: 1px solid #fef08a;
+  border-bottom-left-radius: 4px;
+}
+
+.ma-chat-text { font-size: 14px; line-height: 1.4; }
+.ma-chat-time { font-size: 11px; opacity: 0.7; margin-top: 4px; }
+
+.ma-chat-input-row {
+  display: flex;
+  gap: 10px;
+  padding: 14px 16px;
+  border-top: 1px solid #fef08a;
+  background: white;
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .atc-body { flex-direction: column; }
+  .atc-right { align-items: flex-start; }
+  .hc-body { flex-direction: column; }
+  .hc-right { align-items: flex-start; }
+  .saved-jobs-grid { grid-template-columns: 1fr; }
+}
+
+/* Withdraw Button */
+.btn-withdraw {
+  background: none;
+  border: 2px solid #fbcfe8;
+  color: #9d174d;
+  padding: 5px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-withdraw:hover { background: #fce7f3; }
